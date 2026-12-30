@@ -1,0 +1,9 @@
+build/
+.vs/
+x64/
+*.user
+*.csv
+*.exe
+*.obj
+Automoti.*/
+
